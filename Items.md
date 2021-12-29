@@ -6,4 +6,4 @@ The amount of estus the flask can hold and thereby the usage of the flask can be
 
 # Estus Shard
 
-Estus Shards are the remains of Estus Flasks. They drop rarely from Hollows and can be used as material to strengthen an Estus Flask either by using a Smithing Table or with the help of a Fire Keeper.
+Estus Shards are the remains of [Estus Flask](https://github.com/Skullman-G/MC-Dark-Souls/wiki/Items#estus-flask)s. They drop rarely from Hollows and can be used as material to strengthen an [Estus Flask](https://github.com/Skullman-G/MC-Dark-Souls/wiki/Items#estus-flask) either by using a Smithing Table or with the help of a Fire Keeper.
