@@ -74,6 +74,7 @@ From update 0.4.2 on, MC:DarkSouls will begin to add more customization options 
 Custom weapon movesets must be saved in your datapack folder under data/darksouls/weapon_movesets/moveset_name.json
 Here is an example of a custom weapon moveset:<br>
 
+```json
 {
   "moveset": {
     "light": {
@@ -112,7 +113,8 @@ You can use the names of animations that already exist here or just make your ow
 # Adding your own Animations
 Save your additional animations in your datapack folder under data/darksouls/additional_animations/animation_name.json
 There you can initialize your animation like this:
-
+```json
+{
     "animation_type": "attack",
     "location": "darksouls:axe_dash_attack2",
     "convertTime": 0.2,
@@ -128,6 +130,7 @@ There you can initialize your animation like this:
             "weapon_bone_name": "Tool_R"
         }
     ]
+}
 
 The animation type can either be "static", "attack", or "critical". A static animation is simply an animation without any weapon collision checks If your animation is static you can also ignore the "phases"-entry because it is only needed for attack and critical. The attack animation is used for normal attacks and uses the phases array where "start" stands for the time of the start of the attack phase, "pre_delay" is the start of the weapon swing, "contact" the end of the swing and "end" the end of the phase. The "weapon_bone_name" refers to the name of the bone from the armature of the player. It specifies where to which bone to collider of the weapon should be applied. Because you can only attack with the weapon in your right hand you can leave it at "Tool_R" most of the time. The "location" is the path of the .dae file of your custom animation, which you sadly have to make yourself in a 3d programm using the .dae player model that can be found here in github repository of MC:DarkSouls. The location starts at data/darksouls/animations/.
 "convertTime" is the time it takes to transition from the last animation to this one. "isRepeat" tells the mod if the animation should repeat itself. "model" is the model plus its armature that will be used for this animation. You can leave it at "darksouls:biped" for now because you only need animations for weapon_movesets that change player animations and not for other mobs.
