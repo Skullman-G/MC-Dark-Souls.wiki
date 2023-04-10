@@ -74,6 +74,7 @@ From update 0.4.2 on, MC:DarkSouls will begin to add more customization options 
 Custom weapon movesets must be saved in your datapack folder under data/darksouls/weapon_movesets/moveset_name.json
 Here is an example of a custom weapon moveset:<br>
 
+{
   "moveset": {
     "light": {
       "repeating": true,
@@ -101,6 +102,7 @@ Here is an example of a custom weapon moveset:<br>
       ]
     }
   }
+}
 
 As you may see that entries light, heavy, dash etc. are the different attack types a player can do while having a weapon with the specific moveset equipped.
 "repeating" determines whether the last animation of the attack chain should repeat instead of starting a new attack cycle.
