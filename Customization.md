@@ -1,7 +1,8 @@
 # Adding Weapons and Shields
 Go to the darksouls.toml file in the config folder of your minecraft instance. There you should find an auto-generated example entry of a weapon:
 
-[weapon_config.weapon_name]<br>
+[weapon_config.entry_name]<br>
+                registry_name = "modid:weapon_name"<br>
 		#Allowed Values: S, A, B, C, D, E, NONE<br>
 		faith_scaling = "NONE"<br>
 		collider = "darksouls:shortsword"<br>
@@ -9,7 +10,6 @@ Go to the darksouls.toml file in the config folder of your minecraft instance. T
 		strength_scaling = "NONE"<br>
 		required_strength = 0<br>
 		required_faith = 0<br>
-		registry_name = "sample"<br>
 		required_dexterity = 0<br>
 		#Allowed Values: S, A, B, C, D, E, NONE<br>
 		dexterity_scaling = "NONE"<br>
